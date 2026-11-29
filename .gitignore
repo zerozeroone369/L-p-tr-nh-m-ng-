@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & Secrets
+.env
+*.env.local
+
+# Uploads & Build artifacts
+server/uploads/
+!server/uploads/.gitkeep
+!server/uploads/documents/.gitkeep
+build/
+dist/
+*.spec
+*.exe
+
+# IDE & Testing
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+*.log
+server/tests/.test_server.log

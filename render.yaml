@@ -10,7 +10,9 @@ services:
       - key: PYTHON_VERSION
         value: "3.12.7"
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: studentlife-db
+          property: connectionString
       - key: JWT_SECRET
         generateValue: true
       - key: ALGORITHM
@@ -19,3 +21,9 @@ services:
         value: "1440"
       - key: CORS_ORIGINS
         value: "*"
+
+databases:
+  - name: studentlife-db
+    databaseName: studentlife
+    user: studentlife_admin
+    plan: free
